@@ -23,7 +23,7 @@ public class ThreadCarros extends Thread{
 		System.out.println("Carro " + carro + " chegou ao cruzamento.");
 
 		try {
-			sleep((int) (Math.random() * 1000) + 50); 	// Tempo simulado de travessia
+			sleep((int) (Math.random() * 5000) + 100); 	// Tempo simulado de travessia
 			semaforo.acquire();
 			
 			while (direcCarro == "Parado") {
